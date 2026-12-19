@@ -4,7 +4,7 @@ hey, I'm Adam!
 
 i'm a software engineer & educator based in Amsterdam.
 
-<img width="1844" height="884" alt="image" src="https://github.com/user-attachments/assets/5e3d361e-7af8-43ae-8ff1-9a4f609bce8b" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/5e3d361e-7af8-43ae-8ff1-9a4f609bce8b" />
 
 <img align="center" width="15" height="15" src="https://github.com/CLorant/readme-social-icons/blob/main/medium/filled/twitter-x.svg" />  [@adam_arutyunov](https://x.com/adam_arutyunov)  
 <img align="center" width="15" height="15" src="https://github.com/CLorant/readme-social-icons/blob/main/medium/filled/instagram.svg" /> [@cdarrrr](https://instagram.com/cdarrrr)
