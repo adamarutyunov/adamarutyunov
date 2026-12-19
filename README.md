@@ -4,7 +4,7 @@ hey, I'm Adam!
 
 i'm a software engineer & educator based in Amsterdam.
 
-<img width="300" height="300" alt="me" src="https://github.com/user-attachments/assets/db82df39-92e8-4cee-8d4a-0776118840bf" />
+<img width="1844" height="884" alt="image" src="https://github.com/user-attachments/assets/5e3d361e-7af8-43ae-8ff1-9a4f609bce8b" />
 
 <img align="center" width="15" height="15" src="https://github.com/CLorant/readme-social-icons/blob/main/medium/filled/twitter-x.svg" />  [@adam_arutyunov](https://x.com/adam_arutyunov)  
 <img align="center" width="15" height="15" src="https://github.com/CLorant/readme-social-icons/blob/main/medium/filled/instagram.svg" /> [@cdarrrr](https://instagram.com/cdarrrr)
@@ -13,6 +13,8 @@ i'm a software engineer & educator based in Amsterdam.
 **[🐿 squirrel](https://github.com/adamarutyunov/squirrel)** — the best context manager for running AI coding agents in parallel;  
 **[🚀 launch](https://github.com/adamarutyunov/launch)** — a terminal process manager for local development.  
 **[✏️ usp](https://github.com/adamarutyunov/usp)** — Ultimate Social Poster, a terminal tool + CLI + Action for adapting social media posts for different platforms and uploading them via APIs and browser automations.
+
+i also have a (quite non-typical) blog on productivity & personal growth: [The Freight Train](https://adam.ci/train)
 
 ## my lore
 
@@ -39,7 +41,7 @@ after the studio, I worked on design automation projects with Dodo Pizza (a larg
 in 2025, i moved to Amsterdam and currently work as a software engineer at [Teero](https://teero.com), moving US dental industry forward with AI-native solutions.
 ##
 
-i travel a lot (especially after moving to Europe, after being rejected for a Schengen visa three times). have currently visited 40+ countries.
+i travel quite a lot (especially after moving to Europe, after being rejected for a Schengen visa three times). have currently visited around 45 countries.
 
 [my nomadmania](https://nomadmania.com/profile/21725/)
 
@@ -58,9 +60,9 @@ i also do ↑ open-source projects for engineers and other tech people.
 
 ### cta
 
-welcome to my website: https://adam.ci/me/
+welcome to my website: https://adam.ci/
 
-feel free to follow me on X: https://x.com/adam_arutyunov
+feel free to follow me on X: https://x.com/_adamci
 
 or call me in to speak: https://adam.ci/public/
 
