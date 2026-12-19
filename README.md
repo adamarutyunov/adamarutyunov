@@ -36,7 +36,7 @@ then I was a lead developer of [Potokus](https://www.artlebedev.com/potokus/), a
 
 i also gave lectures on caveats and pitfalls of technical design and implementation of those products. a [recording](https://www.youtube.com/watch?v=1Kja1k-JUBU) from HolyJS conference in Saint-Petersburg (in Russian).
 
-after the studio, I worked on design automation projects with Dodo Pizza (a large IT company and also a pizza delivery chain operating in a dozen countries), and participated in a bunch of smaller projects
+after the studio, I worked on design automation projects with Dodo Pizza (a large IT company and also a pizza delivery chain operating in a dozen countries), helped build [Timestripe](https://timestripe.com), and participated in a bunch of smaller projects
 
 in 2025, i moved to Amsterdam and currently work as a software engineer at [Teero](https://teero.com), moving US dental industry forward with AI-native solutions.
 ##
